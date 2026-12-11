@@ -18,7 +18,7 @@ class Parking {
         avaibleplaces++ ; 
     }
     public void descerasePlaces() {
-        if(avaibleplaces <= 0 ){
+        if(avaibleplaces == 0 ){
             return ; 
         } 
         else {
@@ -36,7 +36,7 @@ class Parking {
         p1.incerasePlaces() ; 
         p1.incerasePlaces() ; 
         p1.descerasePlaces() ;
-        p1.location = "Califonia" ;
+        p1.location = "usa" ;
         p1.displayParking() ; 
     }
 }
