@@ -8,7 +8,9 @@ class Student {
         this.age = age;
         this.studentId = studentId;
     }
-
+    public String getName() {
+        return name ; 
+    }
     public void displayStudentInfo() {
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
