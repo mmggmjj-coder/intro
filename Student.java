@@ -15,6 +15,7 @@ class Student {
         System.out.println("Student ID: " + studentId);
     }
     public static void main(string[] args) {
-        
+        Student student = new Student("ammar" ,19 , 1) ; 
+        student.displayStudentInfo() ; 
     }
 }
